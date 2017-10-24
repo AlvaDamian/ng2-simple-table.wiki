@@ -1,1 +1,1 @@
-Welcome to the ng2-simple-table wiki!
+This wiki is under construction for version 1.0.0!

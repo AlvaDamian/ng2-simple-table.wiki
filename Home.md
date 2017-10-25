@@ -16,3 +16,4 @@ ng2-simple-table aims to display data in a table in a angular2 app, leaving the 
 - Set CSS classes for style. Some CSS classes are injected but they have no definition in the library.
 - Set a Logger.
 - Change the title without reloading all data.
+- Display data from an array or server.

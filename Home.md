@@ -2,7 +2,7 @@ Welcome to the ng2-simple-table wiki!. Here you will learn how to configure and 
 
 ## What this library do?
 
-ng2-simple-table aims to display data in a table in a angular2 app, leaving the user free to set the visual part, filtering methods and ordering.
+ng2-simple-table aims to display data in a table in a angular2 app, leaving the user free to set the visual part, filtering methods, ordering, etc. Everything has to be customizable.
 
 ## What you can do
 
@@ -17,3 +17,4 @@ ng2-simple-table aims to display data in a table in a angular2 app, leaving the 
 - Set a Logger.
 - Change the title without reloading all data.
 - Display data from an array or server.
+- And more.

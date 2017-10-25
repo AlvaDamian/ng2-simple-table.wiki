@@ -1,4 +1,3 @@
-# Installation
 Install this library via npm:
 
     npm i --save ng2-simple-table
